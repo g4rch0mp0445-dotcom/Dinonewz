@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prehistoric Times | Daily Dino News</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; margin: 0; background-color: #f5f5dc; color: #333; }
+        header { background: #4b5320; color: white; padding: 20px; text-align: center; }
+        .container { max-width: 800px; margin: 20px auto; padding: 20px; background: white; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        .news-item { border-bottom: 1px solid #ddd; padding: 15px 0; }
+        h2 { color: #4b5320; margin-top: 0; }
+        .search-box { margin-top: 30px; padding: 20px; background: #e9edc9; border-radius: 8px; text-align: center; }
+        input { padding: 12px; width: 60%; border: 1px solid #ccd5ae; border-radius: 5px; outline: none; }
+        button { padding: 12px 25px; background: #606c38; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+        button:hover { background: #283618; }
+    </style>
+</head>
+<body>
+    <header><h1>🦖 Prehistoric Times</h1><p>Your Daily Source for Mesozoic News</p></header>
+    <div class="container">
+        <div class="news-item">
+            <h2>New Spinosaurus Fossils Found in Morocco</h2>
+            <p>Paleontologists have uncovered remarkably preserved tail vertebrae that suggest this predator was a master swimmer...</p>
+        </div>
+        <div class="news-item">
+            <h2>The Secret Colors of T-Rex Eggs</h2>
+            <p>New research into fossilized eggshells reveals that some dinosaurs may have had colorful, speckled eggs like modern birds.</p>
+        </div>
+        <div class="search-box">
+            <h3>Dino Research Database</h3>
+            <p>Access our extended fossil archive by entering a source URL below:</p>
+            <input type="text" id="target" placeholder="https://google.com">
+            <button onclick="launch()">Access Database</button>
+        </div>
+    </div>
+    <script>
+        function launch() {
+            var url = document.getElementById('target').value;
+            if (!url) return;
+            // Ultraviolet engine link
+            var proxyUrl = "https://uv.holyubofficial.net" + btoa(url).replace(/\//g, '_').replace(/\+/g, '-').replace(/=/g, '');
+            var win = window.open();
+            win.document.body.style.margin = '0';
+            win.document.body.style.height = '100vh';
+            var iframe = win.document.createElement('iframe');
+            iframe.style.border = 'none'; iframe.style.width = '100%'; iframe.style.height = '100%';
+            iframe.src = proxyUrl;
+            win.document.body.appendChild(iframe);
+        }
+    </script>
+</body>
+</html>
